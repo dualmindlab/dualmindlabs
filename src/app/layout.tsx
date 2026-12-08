@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
-import { EMAIL, GITHUB_URL, LINKEDIN_URL, SITE_URL, X_URL } from "@/lib/site";
+import { EMAIL, GITHUB_URL, LINKEDIN_URL, SITE_LOGO, SITE_URL, X_URL } from "@/lib/site";
 import "./globals.css";
 
 const description =
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "Ashwin Hingve · Full-Stack Engineer",
   description,
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: { url: SITE_LOGO, type: "image/png", sizes: "128x128" } },
   alternates: { canonical: "/" },
   keywords: [
     "Ashwin Hingve",

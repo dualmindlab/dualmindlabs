@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useSpring } from "framer-motion";
 import { RESUME_PATH } from "@/lib/site";
+import BrandLogo from "./BrandLogo";
 
 const links = [
   { href: "#about", label: "About" },
@@ -93,38 +94,8 @@ export default function Nav() {
           }}
         >
           {/* Logo */}
-          <a
-            href="#hero"
-            className="text-mono"
-            style={{
-              color: "var(--color-text-secondary)",
-              textDecoration: "none",
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.4rem",
-            }}
-          >
-            <span
-              style={{
-                display: "inline-block",
-                width: "20px",
-                height: "20px",
-                border: "1.5px solid var(--color-accent-teal)",
-                position: "relative",
-              }}
-            >
-              <span
-                style={{
-                  position: "absolute",
-                  inset: "3px",
-                  background: "var(--color-accent-teal)",
-                  opacity: 0.35,
-                }}
-              />
-            </span>
-            <span style={{ color: "var(--color-accent-teal)" }}>AH</span>
-            <span style={{ color: "var(--color-text-dim)" }}>/</span>
-            <span>DML</span>
+          <a href="#hero">
+            <BrandLogo size={44} />
           </a>
 
           {/* Desktop links */}

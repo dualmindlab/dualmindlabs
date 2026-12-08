@@ -1,6 +1,7 @@
 "use client";
 
 import SocialLinks from "./SocialLinks";
+import BrandLogo from "./BrandLogo";
 import { EMAIL } from "@/lib/site";
 
 const navLinks = ["About", "Work", "Experience", "Skills", "Contact"];
@@ -51,36 +52,8 @@ export default function Footer() {
       >
         {/* Left */}
         <div>
-          <div
-            className="text-mono"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.5rem",
-              marginBottom: "1rem",
-            }}
-          >
-            <span
-              style={{
-                display: "inline-block",
-                width: "22px",
-                height: "22px",
-                border: "1.5px solid var(--color-accent-teal)",
-                position: "relative",
-              }}
-            >
-              <span
-                style={{
-                  position: "absolute",
-                  inset: "3px",
-                  background: "var(--color-accent-teal)",
-                  opacity: 0.35,
-                }}
-              />
-            </span>
-            <span style={{ color: "var(--color-accent-teal)" }}>AH</span>
-            <span style={{ color: "var(--color-text-dim)" }}>/</span>
-            <span style={{ color: "var(--color-text-primary)" }}>DML</span>
+          <div style={{ marginBottom: "1rem" }}>
+            <BrandLogo size={48} />
           </div>
           <p
             className="text-body-sm"

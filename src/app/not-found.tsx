@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import BrandLogo from "@/components/BrandLogo";
 
 export default function NotFound() {
   return (
@@ -42,36 +43,9 @@ export default function NotFound() {
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
           transition={{ delay: 0.1, type: "spring", stiffness: 200 }}
-          className="text-mono"
-          style={{
-            display: "inline-flex",
-            alignItems: "center",
-            gap: "0.5rem",
-            marginBottom: "2rem",
-            color: "var(--color-accent-teal)",
-          }}
+          style={{ display: "inline-flex", marginBottom: "2rem" }}
         >
-          <span
-            aria-hidden
-            style={{
-              display: "inline-block",
-              width: "22px",
-              height: "22px",
-              border: "1.5px solid var(--color-accent-teal)",
-              position: "relative",
-            }}
-          >
-            <span
-              style={{
-                position: "absolute",
-                inset: "3px",
-                background: "var(--color-accent-teal)",
-                opacity: 0.35,
-              }}
-            />
-          </span>
-          AH <span style={{ color: "var(--color-text-dim)" }}>/</span>{" "}
-          <span style={{ color: "var(--color-text-primary)" }}>DML</span>
+          <BrandLogo size={56} />
         </motion.div>
 
         <motion.h1

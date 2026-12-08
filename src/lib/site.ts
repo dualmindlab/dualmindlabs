@@ -1,6 +1,5 @@
 /**
- * Shared site constants — single source of truth for contact + social links.
- * Swap a URL here and every consumer (Nav, Hero, Contact, Footer) updates.
+ * Shared site constants for branding, contact, and social links.
  */
 
 export const EMAIL = "ashwin.hingave123@gmail.com";
@@ -12,3 +11,4 @@ export const LINKEDIN_URL = "https://www.linkedin.com/in/ashwin-hingve-28576b238
 export const X_URL = "https://x.com/AshwinHingve";
 
 export const SITE_URL = "https://dualmindlabs.com";
+export const SITE_LOGO = "/media/DML-icon.png";
