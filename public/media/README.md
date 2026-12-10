@@ -7,7 +7,7 @@ Screenshots are connected in `src/components/Work.tsx`. The portrait is used in
 | Asset | Used for |
 |---|---|
 | `ashwin.jpg` | About portrait |
-| `og-image.jpg` | Open Graph and Twitter sharing preview (1200×630) |
+| `og-image.jpg` | GitHub profile banner and social sharing preview (1672×941) |
 | `smart-shaadi.jpg` | Smart Shaadi (featured) |
 | `spaceautotech.jpg` | WebSCADA / SpaceAutoTech (featured) |
 | `pmstore.jpg` | PMStore (featured) |
@@ -20,8 +20,8 @@ Screenshots are connected in `src/components/Work.tsx`. The portrait is used in
 
 ## Dedicated sharing image
 
-`og-image.jpg` is the 1200×630 landscape card used for both Open Graph and
-Twitter link previews. If replacing it, retain the filename and dimensions.
+The GitHub profile README, Open Graph and Twitter link previews all use
+`og-image.jpg`. The original banner is a 1672×941 PNG served at this existing URL.
 The About section continues to use `ashwin.jpg`.
 
 ## Screenshots

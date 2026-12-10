@@ -35,8 +35,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/media/og-image.jpg",
-        width: 1200,
-        height: 630,
+        width: 1672,
+        height: 941,
         alt: "Ashwin Hingve — Full-Stack Engineer",
       },
     ],
